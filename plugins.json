@@ -1,13 +1,22 @@
 {
+  "$schema": "https://raw.githubusercontent.com/rj-nexus/rj_cms_theme_and_plugin_list/main/schema/plugin.schema.json",
+  "plugins": [
   "$schema": "http://json-schema.org/draft-07/schema#",
   "themes": [
     {
+      "repo": "rj-nexus/rj-commerce",
+      "name": "RJ Commerce",
       "repo": "rj-nexus/spotlight",
       "name": "Spotlight",
       "author": "rj-nexus",
+      "version": "1.0.0",
       "version": "1.0.4",
       "verified": true,
       "featured": true,
+      "category": "ecommerce",
+      "tags": ["ecommerce", "shopping-cart", "products", "orders", "payments"],
+      "logo": "https://raw.githubusercontent.com/rj-nexus/rj-commerce/main/logo.png",
+      "screenshots": [],
       "category": "general",
       "tags": ["dark", "glassmorphism", "ai", "saas", "premium"],
       "logo": "https://raw.githubusercontent.com/rj-nexus/spotlight/main/screenshot.png",
@@ -16,8 +25,14 @@
         "https://raw.githubusercontent.com/rj-nexus/spotlight/main/screenshot-2.png"
       ],
       "details": {
+        "description": "Full e-commerce plugin for RJ Nexus. Products, cart, orders, payments and more.",
         "description": "A dark, modern, builder-first theme designed for SaaS platforms, AI products, and digital agencies.",
         "features": [
+          "Product management",
+          "Shopping cart",
+          "Order tracking",
+          "Multiple payment gateways",
+          "Inventory management"
           "20+ custom premium widgets",
           "Animated glassmorphism UI",
           "Dark mode map and contact forms",
@@ -27,23 +42,35 @@
       "installation": {
         "steps": [
           "Download the ZIP from the releases page",
+          "Go to Admin → Plugins → Upload Plugin",
+          "Select the ZIP and click Upload",
+          "Click Activate next to the plugin"
           "Go to Admin → Appearance → Themes",
           "Upload the ZIP file",
           "Click Activate"
         ]
       },
       "development": {
+        "requires": "RJ Nexus >= 1.8.0, PHP >= 8.2",
+        "docs": "https://github.com/rj-nexus/rj-commerce#readme"
         "requires": "RJ Nexus >= 1.8.6",
         "docs": "https://github.com/rj-nexus/spotlight#readme"
       }
     },
     {
+      "repo": "mr-ruhid/rj-plugin-form-builder",
+      "name": "Form Builder",
+      "author": "rj-nexus",
+      "version": "1.1.1",
       "repo": "rj-nexus/rj-default-theme",
       "name": "RJ Default",
       "author": "mr-ruhid",
       "version": "1.0.2",
       "verified": true,
       "featured": false,
+      "category": "forms",
+      "tags": ["forms", "builder", "submissions"],
+      "logo": "https://raw.githubusercontent.com/mr-ruhid/rj-plugin-form-builder/main/logo.png",
       "category": "general",
       "tags": ["minimal", "blog"],
       "logo": "https://raw.githubusercontent.com/rj-nexus/rj-default-theme/refs/heads/main/screenshot.png",
@@ -133,8 +160,14 @@
       "logo": "https://cdn.jsdelivr.net/gh/rj-nexus/le-bistro@main/screenshot.webp",
       "screenshots": [],
       "details": {
+        "description": "Create, manage, and embed forms. Includes RJBuilder widget and admin panel.",
         "description": "A warm, editorial restaurant theme with hand-drawn sketches, scroll-reveal typography, and a full corporate content suite for cafes, bistros, and fine dining venues.",
         "features": [
+          "Drag & drop form builder",
+          "Multiple field types",
+          "Submissions management",
+          "RJBuilder widget integration",
+          "Fully isolated architecture"
           "24 custom widgets (statement, story, 360 tour, video cover, contact form, rate us, partnerships, catering, and more)",
           "Animated hand-drawn SVG illustrations with scroll-driven draw-in",
           "Scroll-reveal word-by-word typography",
@@ -152,15 +185,19 @@
       "installation": {
         "steps": [
           "Download the ZIP from the releases page",
+          "Go to Admin → Plugins → Upload Plugin",
+          "Select the ZIP and click Upload",
+          "Click Activate next to the plugin"
           "Go to Admin → Appearance → Themes",
           "Upload the ZIP file",
           "Click Activate"
         ]
       },
       "development": {
+        "requires": "RJ Nexus >= 1.8.0, PHP >= 8.2",
+        "docs": "https://github.com/mr-ruhid/rj-plugin-form-builder#readme"
         "requires": "RJ Nexus >= 1.13",
         "docs": "https://github.com/rj-nexus/le-bistro#readme"
       }
     }
   ]
-}
